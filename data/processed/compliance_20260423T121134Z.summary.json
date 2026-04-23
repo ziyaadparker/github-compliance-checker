@@ -1,0 +1,14 @@
+{
+  "run_id": "20260423T121134Z",
+  "generated_at": "2026-04-23T12:15:55.557190+00:00",
+  "parquet_path": "data/processed/compliance_20260423T121134Z.parquet",
+  "total_prs": 6,
+  "compliant_prs": 0,
+  "non_compliant_prs": 6,
+  "compliance_rate": 0.0,
+  "violations_by_repository": {
+    "scytale-repo3": 4,
+    "Scytale_repo": 1,
+    "scytale-repo2": 1
+  }
+}

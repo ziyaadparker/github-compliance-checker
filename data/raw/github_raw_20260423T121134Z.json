@@ -1,0 +1,1007 @@
+{
+  "run_id": "20260423T121134Z",
+  "extracted_at": "2026-04-23T12:15:55.517431+00:00",
+  "org": "Scytale-exercise",
+  "repositories": [
+    "SCytale-repo4",
+    "Scytale_repo",
+    "scytale-repo2",
+    "scytale-repo3"
+  ],
+  "records": [
+    {
+      "repository": "Scytale_repo",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 1,
+        "title": "Open pr",
+        "state": "closed",
+        "merged": null,
+        "merged_at": null,
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "main"
+        },
+        "head": {
+          "ref": "aviyashar-patch-1",
+          "sha": "37a0b1e67906fc0672a66ddae96a53b28676ccfe"
+        },
+        "html_url": "https://github.com/Scytale-exercise/Scytale_repo/pull/1"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "37a0b1e67906fc0672a66ddae96a53b28676ccfe",
+          "total_count": 0,
+          "repository": {
+            "id": 724133322,
+            "node_id": "R_kgDOKyllyg",
+            "name": "Scytale_repo",
+            "full_name": "Scytale-exercise/Scytale_repo",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/Scytale_repo",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/commits/37a0b1e67906fc0672a66ddae96a53b28676ccfe",
+          "url": "https://api.github.com/repos/Scytale-exercise/Scytale_repo/commits/37a0b1e67906fc0672a66ddae96a53b28676ccfe/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "37a0b1e67906fc0672a66ddae96a53b28676ccfe",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-27T13:45:53Z"
+          },
+          "message": "Open pr"
+        }
+      ]
+    },
+    {
+      "repository": "scytale-repo2",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 1,
+        "title": "Update README.md",
+        "state": "closed",
+        "merged": null,
+        "merged_at": "2023-11-27T13:34:05Z",
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "main"
+        },
+        "head": {
+          "ref": "aviyashar-patch-1",
+          "sha": "a9764387ffd8870e05b99d77ac9cd04b7738c364"
+        },
+        "html_url": "https://github.com/Scytale-exercise/scytale-repo2/pull/1"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "a9764387ffd8870e05b99d77ac9cd04b7738c364",
+          "total_count": 0,
+          "repository": {
+            "id": 724140378,
+            "node_id": "R_kgDOKymBWg",
+            "name": "scytale-repo2",
+            "full_name": "Scytale-exercise/scytale-repo2",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/scytale-repo2",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/commits/a9764387ffd8870e05b99d77ac9cd04b7738c364",
+          "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo2/commits/a9764387ffd8870e05b99d77ac9cd04b7738c364/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "a9764387ffd8870e05b99d77ac9cd04b7738c364",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-27T13:33:45Z"
+          },
+          "message": "Update README.md"
+        }
+      ]
+    },
+    {
+      "repository": "scytale-repo3",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 1,
+        "title": "Chore/ops 197/last fixes before publishing",
+        "state": "closed",
+        "merged": null,
+        "merged_at": "2023-11-21T12:23:48Z",
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "master"
+        },
+        "head": {
+          "ref": "chore/OPS-197/last-fixes-before-publishing",
+          "sha": "ea33a9b02f196061ef374d7f1ed97ec2de2db5ce"
+        },
+        "html_url": "https://github.com/Scytale-exercise/scytale-repo3/pull/1"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "ea33a9b02f196061ef374d7f1ed97ec2de2db5ce",
+          "total_count": 0,
+          "repository": {
+            "id": 721612130,
+            "node_id": "R_kgDOKwLtYg",
+            "name": "scytale-repo3",
+            "full_name": "Scytale-exercise/scytale-repo3",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/scytale-repo3",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/ea33a9b02f196061ef374d7f1ed97ec2de2db5ce",
+          "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/ea33a9b02f196061ef374d7f1ed97ec2de2db5ce/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "0ab1362315df0129f6d523adacffb111f3b5b5dc",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T07:21:19Z"
+          },
+          "message": "changed scytale cli to scytale oracle"
+        },
+        {
+          "sha": "382a8ba5b24aa8d3dcabc2537ee73cc9de9897e9",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T07:49:08Z"
+          },
+          "message": "fixed auth - env var instead of file"
+        },
+        {
+          "sha": "86016bd89474fc03d44a90b210e7e696feeb9284",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T08:10:15Z"
+          },
+          "message": "added header"
+        },
+        {
+          "sha": "f69644d1f531e21a9e4daadeb3f5e5152a1bdd31",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T10:58:28Z"
+          },
+          "message": "added requirements"
+        },
+        {
+          "sha": "beac84505173a8335b9424c6715cc7bdeca92319",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:03:15Z"
+          },
+          "message": "fixed typo"
+        },
+        {
+          "sha": "05c0299e965e5975acfa33552220cbb1ba1c4770",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:12:04Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "726a1ba5a46f05d7b5de62886ee9e2c3a37ba863",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:16:27Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "9854c5d53a68471ecfe6481afe06a7dda24a1d8b",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:19:08Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "fc6960c673ca8b4a55c45d71d9397391e20c78ab",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:19:51Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "27359670c39dac41a48da6a67ecdf7b22a5fe8d3",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:20:33Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "1a968a8e3319b5dcef096fd39752b3b7de1cdbf3",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:21:01Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "109c1220a60f19295f6fcfa511db8fa9ced6965a",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:21:39Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "236035bf753daaa7f4ef53628dacaf20ed17158f",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:22:33Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "1b9156874cdbc41cf972e41b29191c1421f48d9d",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:25:00Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "a4cd245daa810819f1fc27017546d8bf4b95bf7a",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:29:51Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "7a38b1ce0af6d544144535cb0b6b4d3e0ea961fb",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:34:23Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "80d66ca09972d60e2c9880af5693595f59fe55f0",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T11:39:31Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "b00a0ae544dd25d3fce9910e4672ab221e3068ec",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T13:39:30Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "6efb9f544dbdb51e82244ed9f78a02d6fb0c5cab",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-06-30T16:43:11Z"
+          },
+          "message": "finished readme"
+        },
+        {
+          "sha": "f31704984ff67b474e43a0ad7b2d16c9ecdf7643",
+          "author": {
+            "login": null,
+            "id": null
+          },
+          "commit_author": {
+            "name": "evoosa",
+            "email": "eva@scytale.ai",
+            "date": "2022-07-11T08:26:55Z"
+          },
+          "message": "fixed README alignment"
+        },
+        {
+          "sha": "ea33a9b02f196061ef374d7f1ed97ec2de2db5ce",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:23:37Z"
+          },
+          "message": "Merge branch 'master' into chore/OPS-197/last-fixes-before-publishing"
+        }
+      ]
+    },
+    {
+      "repository": "scytale-repo3",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 2,
+        "title": "Update README.md",
+        "state": "closed",
+        "merged": null,
+        "merged_at": "2023-11-21T12:25:14Z",
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "feature/eva"
+        },
+        "head": {
+          "ref": "aviyashar-patch-1",
+          "sha": "b8a223d816d293a612bbfc71f3ffa13f2d7c3285"
+        },
+        "html_url": "https://github.com/Scytale-exercise/scytale-repo3/pull/2"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "b8a223d816d293a612bbfc71f3ffa13f2d7c3285",
+          "total_count": 0,
+          "repository": {
+            "id": 721612130,
+            "node_id": "R_kgDOKwLtYg",
+            "name": "scytale-repo3",
+            "full_name": "Scytale-exercise/scytale-repo3",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/scytale-repo3",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/b8a223d816d293a612bbfc71f3ffa13f2d7c3285",
+          "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/b8a223d816d293a612bbfc71f3ffa13f2d7c3285/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "b8a223d816d293a612bbfc71f3ffa13f2d7c3285",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:25:05Z"
+          },
+          "message": "Update README.md"
+        }
+      ]
+    },
+    {
+      "repository": "scytale-repo3",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 3,
+        "title": "Feature/eva",
+        "state": "closed",
+        "merged": null,
+        "merged_at": "2023-11-21T12:27:11Z",
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "master"
+        },
+        "head": {
+          "ref": "feature/eva",
+          "sha": "4fca06ccb1a8766721163c35e95802fd5f97c28a"
+        },
+        "html_url": "https://github.com/Scytale-exercise/scytale-repo3/pull/3"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "4fca06ccb1a8766721163c35e95802fd5f97c28a",
+          "total_count": 0,
+          "repository": {
+            "id": 721612130,
+            "node_id": "R_kgDOKwLtYg",
+            "name": "scytale-repo3",
+            "full_name": "Scytale-exercise/scytale-repo3",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/scytale-repo3",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/4fca06ccb1a8766721163c35e95802fd5f97c28a",
+          "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/4fca06ccb1a8766721163c35e95802fd5f97c28a/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "b8a223d816d293a612bbfc71f3ffa13f2d7c3285",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:25:05Z"
+          },
+          "message": "Update README.md"
+        },
+        {
+          "sha": "157ef294248d773a3abeed5b8e6ff654c161358d",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:25:14Z"
+          },
+          "message": "Merge pull request #2 from Scytale-exercise/aviyashar-patch-1\n\nUpdate README.md"
+        },
+        {
+          "sha": "4fca06ccb1a8766721163c35e95802fd5f97c28a",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:27:01Z"
+          },
+          "message": "Merge branch 'master' into feature/eva"
+        }
+      ]
+    },
+    {
+      "repository": "scytale-repo3",
+      "owner": "Scytale-exercise",
+      "pr": {
+        "number": 4,
+        "title": "avi pull request",
+        "state": "closed",
+        "merged": null,
+        "merged_at": "2023-11-21T12:29:07Z",
+        "user": {
+          "login": "aviyashar",
+          "id": 41910398
+        },
+        "base": {
+          "ref": "master"
+        },
+        "head": {
+          "ref": "aviyashar-patch-1",
+          "sha": "d17ac501de44a0cda0a8dc41e40c884a6a8bfa5a"
+        },
+        "html_url": "https://github.com/Scytale-exercise/scytale-repo3/pull/4"
+      },
+      "reviews": [],
+      "status_checks": {
+        "combined_status": {
+          "state": "pending",
+          "statuses": [],
+          "sha": "d17ac501de44a0cda0a8dc41e40c884a6a8bfa5a",
+          "total_count": 0,
+          "repository": {
+            "id": 721612130,
+            "node_id": "R_kgDOKwLtYg",
+            "name": "scytale-repo3",
+            "full_name": "Scytale-exercise/scytale-repo3",
+            "private": false,
+            "owner": {
+              "login": "Scytale-exercise",
+              "id": 151637554,
+              "node_id": "O_kgDOCQnOMg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/151637554?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Scytale-exercise",
+              "html_url": "https://github.com/Scytale-exercise",
+              "followers_url": "https://api.github.com/users/Scytale-exercise/followers",
+              "following_url": "https://api.github.com/users/Scytale-exercise/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Scytale-exercise/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Scytale-exercise/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Scytale-exercise/subscriptions",
+              "organizations_url": "https://api.github.com/users/Scytale-exercise/orgs",
+              "repos_url": "https://api.github.com/users/Scytale-exercise/repos",
+              "events_url": "https://api.github.com/users/Scytale-exercise/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Scytale-exercise/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "html_url": "https://github.com/Scytale-exercise/scytale-repo3",
+            "description": null,
+            "fork": false,
+            "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3",
+            "forks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/forks",
+            "keys_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/keys{/key_id}",
+            "collaborators_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/collaborators{/collaborator}",
+            "teams_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/teams",
+            "hooks_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/hooks",
+            "issue_events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/events{/number}",
+            "events_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/events",
+            "assignees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/assignees{/user}",
+            "branches_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/branches{/branch}",
+            "tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/tags",
+            "blobs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/blobs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/tags{/sha}",
+            "git_refs_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/refs{/sha}",
+            "trees_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/trees{/sha}",
+            "statuses_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/statuses/{sha}",
+            "languages_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/languages",
+            "stargazers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/stargazers",
+            "contributors_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contributors",
+            "subscribers_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscribers",
+            "subscription_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/subscription",
+            "commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits{/sha}",
+            "git_commits_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/git/commits{/sha}",
+            "comments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/comments{/number}",
+            "issue_comment_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues/comments{/number}",
+            "contents_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/contents/{+path}",
+            "compare_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/compare/{base}...{head}",
+            "merges_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/merges",
+            "archive_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/{archive_format}{/ref}",
+            "downloads_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/downloads",
+            "issues_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/issues{/number}",
+            "pulls_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/pulls{/number}",
+            "milestones_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/milestones{/number}",
+            "notifications_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/notifications{?since,all,participating}",
+            "labels_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/labels{/name}",
+            "releases_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/releases{/id}",
+            "deployments_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/deployments"
+          },
+          "commit_url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/d17ac501de44a0cda0a8dc41e40c884a6a8bfa5a",
+          "url": "https://api.github.com/repos/Scytale-exercise/scytale-repo3/commits/d17ac501de44a0cda0a8dc41e40c884a6a8bfa5a/status"
+        },
+        "check_runs": []
+      },
+      "commits": [
+        {
+          "sha": "d17ac501de44a0cda0a8dc41e40c884a6a8bfa5a",
+          "author": {
+            "login": "aviyashar",
+            "id": 41910398
+          },
+          "commit_author": {
+            "name": "Avi Yashar",
+            "email": "41910398+aviyashar@users.noreply.github.com",
+            "date": "2023-11-21T12:28:24Z"
+          },
+          "message": "Update data"
+        }
+      ]
+    }
+  ]
+}
